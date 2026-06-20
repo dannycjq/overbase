@@ -34,6 +34,12 @@ const JOIN_FORMAT_STARTER_RECOMMENDATION_BY_INDUSTRY = {
 		description:
 			'Give consultants the background they need to act on client opportunities.'
 	},
+	'management-consulting': {
+		slug: 'management-consulting-call-intelligence',
+		title: 'Surface engagement opportunities',
+		description:
+			'Turn client conversations into focused briefs for partners and engagement leads.'
+	},
 	'tech-consulting': {
 		slug: 'tech-consulting-call-intelligence',
 		title: 'Surface account opportunities',

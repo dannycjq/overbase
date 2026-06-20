@@ -3,6 +3,7 @@ import { formatStarter as renewalUpsell } from './renewal-upsell';
 import { formatStarter as pitchContext } from './pitch-context';
 import { formatStarter as callIntelligence } from './call-intelligence';
 import { formatStarter as financeWhitespaceAnalysis } from './finance-whitespace-analysis';
+import { formatStarter as managementConsultingCallIntelligence } from './management-consulting-call-intelligence';
 import { formatStarter as techConsultingCallIntelligence } from './tech-consulting-call-intelligence';
 import { formatStarter as topOfMind } from './top-of-mind';
 
@@ -12,6 +13,7 @@ export const formatStarterEntries = [
 	pitchContext,
 	callIntelligence,
 	financeWhitespaceAnalysis,
+	managementConsultingCallIntelligence,
 	techConsultingCallIntelligence,
 	topOfMind
 ] as const;

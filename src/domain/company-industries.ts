@@ -5,6 +5,7 @@ export const SUPPORTED_COMPANY_INDUSTRIES = [
 	{ id: 'law', label: 'Law' },
 	{ id: 'finance', label: 'Finance' },
 	{ id: 'consulting', label: 'Consulting' },
+	{ id: 'management-consulting', label: 'Management consulting' },
 	{ id: 'tech-consulting', label: 'Tech consulting' }
 ] as const;
 
